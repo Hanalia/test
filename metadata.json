@@ -1,0 +1,7 @@
+{
+  "name": "TastyMap AI",
+  "description": "An intelligent restaurant recommender powered by Gemini 2.5 Flash with Google Maps Grounding to find the best local spots.",
+  "requestFramePermissions": [
+    "geolocation"
+  ]
+}
